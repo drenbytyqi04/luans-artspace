@@ -54,6 +54,19 @@ export const works: Work[] = [
     credit: "Text by Marina Faust — Parallel Vienna, 2015",
   },
   {
+    id: "national-hero",
+    title: "National Hero",
+    year: 2009,
+    medium: "Chalk, color",
+    dimensions: "100 × 90 cm",
+    image: nationalHero1.url,
+    images: [nationalHero1.url, nationalHero2.url],
+    orientation: "portrait",
+    description:
+      "How do we represent a hero today? Perhaps only through absence: a pedestal bearing two broken legs. Standing guard outside the gallery, this fragment evokes the ruins of fallen regimes, echoing images of the past while hinting at uncertain futures.",
+    credit: "Text by Galit Eliat — 2008–2009",
+  },
+  {
     id: "untitled-i",
     title: "Untitled I",
     year: 2024,
