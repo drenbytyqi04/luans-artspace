@@ -100,6 +100,18 @@ export const works: Work[] = [
     credit: "Text by Galit Eliat — 2008–2009",
   },
   {
+    id: "huni",
+    title: "Huni",
+    year: 2016,
+    medium: "Bronze",
+    dimensions: "170 × 4 × 4 cm",
+    image: huni1.url,
+    images: [huni1.url, huni2.url, huni3.url],
+    orientation: "portrait",
+    description:
+      "Huni derives from a simple stick once used in the garden to support tomato plants. It becomes a monument to care, memory, and return.",
+  },
+  {
     id: "untitled-i",
     title: "Untitled I",
     year: 2024,
