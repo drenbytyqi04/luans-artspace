@@ -20,6 +20,9 @@ import milotsBrotherBronze1 from "@/assets/milots-brother-bronze-1.jpg.asset.jso
 import milotsBrotherBronze2 from "@/assets/milots-brother-bronze-2.jpg.asset.json";
 import milotsBrotherBronze3 from "@/assets/milots-brother-bronze-3.jpg.asset.json";
 import milotsBrotherBronze4 from "@/assets/milots-brother-bronze-4.jpg.asset.json";
+import huni1 from "@/assets/huni-1.jpg.asset.json";
+import huni2 from "@/assets/huni-2.jpg.asset.json";
+import huni3 from "@/assets/huni-3.jpg.asset.json";
 
 export interface Work {
   id: string;
