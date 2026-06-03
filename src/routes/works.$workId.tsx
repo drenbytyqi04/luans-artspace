@@ -51,7 +51,7 @@ function WorkDetail() {
 
       <div className="mt-8 grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-12 lg:gap-20 items-start">
         <div className="space-y-6">
-          {(work.images ?? [work.image]).map((src, i) => (
+          {(work.images ?? [work.image]).map((src: string, i: number) => (
             <div key={i} className="bg-muted">
               <img
                 src={src}
