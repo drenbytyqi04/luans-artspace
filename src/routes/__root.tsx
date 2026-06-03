@@ -67,6 +67,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "Luan Bajraktari" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:title", content: "Luan Bajraktari — Contemporary Artist" },
+      { name: "twitter:title", content: "Luan Bajraktari — Contemporary Artist" },
+      { property: "og:description", content: "Portfolio and biography of Luan Bajraktari, contemporary artist based in Berlin." },
+      { name: "twitter:description", content: "Portfolio and biography of Luan Bajraktari, contemporary artist based in Berlin." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/cbf1732e-cf27-4219-a624-3e9cf0d3d4c9/id-preview-21df00a8--a52f5550-04ea-4e89-a2ef-4b45db5edfc9.lovable.app-1780514005125.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/cbf1732e-cf27-4219-a624-3e9cf0d3d4c9/id-preview-21df00a8--a52f5550-04ea-4e89-a2ef-4b45db5edfc9.lovable.app-1780514005125.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
