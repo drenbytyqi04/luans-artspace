@@ -10,6 +10,8 @@ import identita3 from "@/assets/identita-3.jpg.asset.json";
 import untitled2013a from "@/assets/untitled-2013-1.jpg.asset.json";
 import untitled2013b from "@/assets/untitled-2013-2.jpg.asset.json";
 import untitled2013c from "@/assets/untitled-2013-3.jpg.asset.json";
+import nationalHero1 from "@/assets/national-hero-1.jpg.asset.json";
+import nationalHero2 from "@/assets/national-hero-2.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -50,6 +52,19 @@ export const works: Work[] = [
     description:
       "Luan Bajraktari has created an additional space in the former post office building in Vienna, which resembles a monarchist labyrinth with long corridors and countless rooms. A space in the space made with fences and pliers. A space confined by wire mesh. A non-accessible space. Not a cage — it is open at the top. Sky is allowed. One cannot enter, but one can see inside the confined. Into the delimitation. Does one find oneself inside or outside? And of what? His ‘fenced space’ fills the exhibition space completely; it is transparent and creates the idea of imprisonment. It remains unclear if the viewer outside is not the prisoner and if it would not be preferable to be inside Luan Bajraktari’s ‘fenced space’. Two ropes of barbed wire complete the fence on the top. One is tempted to forget the metaphor of the border, the camp and the prison and to move into the freedom of this enclosure.",
     credit: "Text by Marina Faust — Parallel Vienna, 2015",
+  },
+  {
+    id: "national-hero",
+    title: "National Hero",
+    year: 2009,
+    medium: "Chalk, color",
+    dimensions: "100 × 90 cm",
+    image: nationalHero1.url,
+    images: [nationalHero1.url, nationalHero2.url],
+    orientation: "portrait",
+    description:
+      "How do we represent a hero today? Perhaps only through absence: a pedestal bearing two broken legs. Standing guard outside the gallery, this fragment evokes the ruins of fallen regimes, echoing images of the past while hinting at uncertain futures.",
+    credit: "Text by Galit Eliat — 2008–2009",
   },
   {
     id: "untitled-i",
