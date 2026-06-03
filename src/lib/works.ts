@@ -23,6 +23,9 @@ import milotsBrotherBronze4 from "@/assets/milots-brother-bronze-4.jpg.asset.jso
 import huni1 from "@/assets/huni-1.jpg.asset.json";
 import huni2 from "@/assets/huni-2.jpg.asset.json";
 import huni3 from "@/assets/huni-3.jpg.asset.json";
+import tasteAccident1 from "@/assets/taste-accident-1.jpg.asset.json";
+import tasteAccident2 from "@/assets/taste-accident-2.jpg.asset.json";
+import tasteAccident3 from "@/assets/taste-accident-3.jpg.asset.json";
 
 export interface Work {
   id: string;
