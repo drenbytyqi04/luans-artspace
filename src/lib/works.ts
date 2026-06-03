@@ -4,6 +4,9 @@ import work3 from "@/assets/work-3.jpg";
 import work4 from "@/assets/work-4.jpg";
 import work5 from "@/assets/work-5.jpg";
 import work6 from "@/assets/work-6.jpg";
+import identita1 from "@/assets/identita-1.jpg.asset.json";
+import identita2 from "@/assets/identita-2.jpg.asset.json";
+import identita3 from "@/assets/identita-3.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -12,11 +15,26 @@ export interface Work {
   medium: string;
   dimensions: string;
   image: string;
+  images?: string[];
   orientation: "portrait" | "landscape" | "square";
   description: string;
+  credit?: string;
 }
 
 export const works: Work[] = [
+  {
+    id: "identita-in-mutazione",
+    title: "Identita in mutazione",
+    year: 2016,
+    medium: "Wire",
+    dimensions: "1300 × 185 × 50 cm",
+    image: identita1.url,
+    images: [identita1.url, identita2.url, identita3.url],
+    orientation: "landscape",
+    description:
+      "There are two doorways leading into the exhibition space. By connecting the two entrances via a slim pathway consisting of a garden fence, Luan Bajraktari renders the rest of the room unusable. The narrow route is entered from both sides, making space scarce and forcing movement in relation to others. The work reacts directly to the given space, absorbing it and shaping how bodies move within it, creating a sense of proximity, control, and constraint.",
+    credit: "Text by Sandra Petrasevic",
+  },
   {
     id: "untitled-i",
     title: "Untitled I",
