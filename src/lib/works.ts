@@ -20,6 +20,9 @@ import milotsBrotherBronze1 from "@/assets/milots-brother-bronze-1.jpg.asset.jso
 import milotsBrotherBronze2 from "@/assets/milots-brother-bronze-2.jpg.asset.json";
 import milotsBrotherBronze3 from "@/assets/milots-brother-bronze-3.jpg.asset.json";
 import milotsBrotherBronze4 from "@/assets/milots-brother-bronze-4.jpg.asset.json";
+import huni1 from "@/assets/huni-1.jpg.asset.json";
+import huni2 from "@/assets/huni-2.jpg.asset.json";
+import huni3 from "@/assets/huni-3.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -95,6 +98,18 @@ export const works: Work[] = [
     description:
       "How do we represent a hero today? Perhaps only through absence: a pedestal bearing two broken legs. Standing guard outside the gallery, this fragment evokes the ruins of fallen regimes, echoing images of the past while hinting at uncertain futures.",
     credit: "Text by Galit Eliat — 2008–2009",
+  },
+  {
+    id: "huni",
+    title: "Huni",
+    year: 2016,
+    medium: "Bronze",
+    dimensions: "170 × 4 × 4 cm",
+    image: huni1.url,
+    images: [huni1.url, huni2.url, huni3.url],
+    orientation: "portrait",
+    description:
+      "Huni derives from a simple stick once used in the garden to support tomato plants. It becomes a monument to care, memory, and return.",
   },
   {
     id: "untitled-i",
