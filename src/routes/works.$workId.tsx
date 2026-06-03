@@ -50,8 +50,17 @@ function WorkDetail() {
       </Link>
 
       <div className="mt-8 grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-12 lg:gap-20 items-start">
-        <div className="bg-muted">
-          <img src={work.image} alt={`${work.title}, ${work.year}`} className="w-full h-auto" />
+        <div className="space-y-6">
+          {(work.images ?? [work.image]).map((src, i) => (
+            <div key={i} className="bg-muted">
+              <img
+                src={src}
+                alt={`${work.title}, ${work.year} — view ${i + 1}`}
+                className="w-full h-auto"
+                loading={i === 0 ? "eager" : "lazy"}
+              />
+            </div>
+          ))}
         </div>
         <aside className="lg:sticky lg:top-28">
           <h1 className="font-serif text-3xl md:text-4xl italic">{work.title}</h1>
@@ -63,6 +72,11 @@ function WorkDetail() {
           <p className="mt-10 text-sm leading-relaxed text-muted-foreground max-w-md">
             {work.description}
           </p>
+          {work.credit && (
+            <p className="mt-6 text-xs uppercase tracking-[0.18em] text-muted-foreground">
+              {work.credit}
+            </p>
+          )}
         </aside>
       </div>
     </article>
