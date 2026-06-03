@@ -16,6 +16,10 @@ import milotsBrother1 from "@/assets/milots-brother-1.jpg.asset.json";
 import milotsBrother2 from "@/assets/milots-brother-2.jpg.asset.json";
 import milotsBrother3 from "@/assets/milots-brother-3.jpg.asset.json";
 import milotsBrother4 from "@/assets/milots-brother-4.jpg.asset.json";
+import milotsBrotherBronze1 from "@/assets/milots-brother-bronze-1.jpg.asset.json";
+import milotsBrotherBronze2 from "@/assets/milots-brother-bronze-2.jpg.asset.json";
+import milotsBrotherBronze3 from "@/assets/milots-brother-bronze-3.jpg.asset.json";
+import milotsBrotherBronze4 from "@/assets/milots-brother-bronze-4.jpg.asset.json";
 
 export interface Work {
   id: string;
