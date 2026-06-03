@@ -26,6 +26,9 @@ import huni3 from "@/assets/huni-3.jpg.asset.json";
 import tasteAccident1 from "@/assets/taste-accident-1.jpg.asset.json";
 import tasteAccident2 from "@/assets/taste-accident-2.jpg.asset.json";
 import tasteAccident3 from "@/assets/taste-accident-3.jpg.asset.json";
+import speca1 from "@/assets/speca-1.jpg.asset.json";
+import speca2 from "@/assets/speca-2.jpg.asset.json";
+import speca3 from "@/assets/speca-3.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -126,6 +129,18 @@ export const works: Work[] = [
     description:
       "Drawing inspiration from forms deeply rooted in his personal space and childhood, Luan Bajraktari reimagines them through different materials, seeking to uncover their deeper significance. The artist's work reflects on the notion of home from a diasporic perspective, transforming everyday objects to examine our connections to them. His sculptural installations challenge conventional binaries, such as usefulness versus uselessness and materiality versus immateriality, prompting a reevaluation of the meanings we attach to ordinary items. Objects once infused with emotional attachment — through memory, use, or heritage — transcend their functional roles to inhabit a new conceptual space. Taste Accident invites reflection, encouraging a heightened awareness of one's surroundings and the layers of meaning within familiar forms. In exploring the intersection of personal and collective experiences, Bajraktari's work engages with cultural practices and traditions that shape our understanding of identity and belonging.",
     credit: "Text by Salome Zelic — Galleria Continua, Paris",
+  },
+  {
+    id: "speca",
+    title: "Speca",
+    year: 2015,
+    medium: "Bronze",
+    dimensions: "12 × 8 × 8 cm",
+    image: speca1.url,
+    images: [speca1.url, speca2.url, speca3.url],
+    orientation: "portrait",
+    description:
+      "The work carries the memory of home, transforming this humble vegetable into a monument of memory and belonging, a symbol of nourishment that shapes both body and identity.",
   },
   {
     id: "untitled-i",
