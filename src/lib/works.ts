@@ -10,6 +10,8 @@ import identita3 from "@/assets/identita-3.jpg.asset.json";
 import untitled2013a from "@/assets/untitled-2013-1.jpg.asset.json";
 import untitled2013b from "@/assets/untitled-2013-2.jpg.asset.json";
 import untitled2013c from "@/assets/untitled-2013-3.jpg.asset.json";
+import nationalHero1 from "@/assets/national-hero-1.jpg.asset.json";
+import nationalHero2 from "@/assets/national-hero-2.jpg.asset.json";
 
 export interface Work {
   id: string;
