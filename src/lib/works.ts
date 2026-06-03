@@ -131,6 +131,18 @@ export const works: Work[] = [
     credit: "Text by Salome Zelic — Galleria Continua, Paris",
   },
   {
+    id: "speca",
+    title: "Speca",
+    year: 2015,
+    medium: "Bronze",
+    dimensions: "12 × 8 × 8 cm",
+    image: speca1.url,
+    images: [speca1.url, speca2.url, speca3.url],
+    orientation: "portrait",
+    description:
+      "The work carries the memory of home, transforming this humble vegetable into a monument of memory and belonging, a symbol of nourishment that shapes both body and identity.",
+  },
+  {
     id: "untitled-i",
     title: "Untitled I",
     year: 2024,
