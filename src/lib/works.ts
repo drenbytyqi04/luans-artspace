@@ -12,6 +12,10 @@ import untitled2013b from "@/assets/untitled-2013-2.jpg.asset.json";
 import untitled2013c from "@/assets/untitled-2013-3.jpg.asset.json";
 import nationalHero1 from "@/assets/national-hero-1.jpg.asset.json";
 import nationalHero2 from "@/assets/national-hero-2.jpg.asset.json";
+import milotsBrother1 from "@/assets/milots-brother-1.jpg.asset.json";
+import milotsBrother2 from "@/assets/milots-brother-2.jpg.asset.json";
+import milotsBrother3 from "@/assets/milots-brother-3.jpg.asset.json";
+import milotsBrother4 from "@/assets/milots-brother-4.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -52,6 +56,19 @@ export const works: Work[] = [
     description:
       "Luan Bajraktari has created an additional space in the former post office building in Vienna, which resembles a monarchist labyrinth with long corridors and countless rooms. A space in the space made with fences and pliers. A space confined by wire mesh. A non-accessible space. Not a cage — it is open at the top. Sky is allowed. One cannot enter, but one can see inside the confined. Into the delimitation. Does one find oneself inside or outside? And of what? His ‘fenced space’ fills the exhibition space completely; it is transparent and creates the idea of imprisonment. It remains unclear if the viewer outside is not the prisoner and if it would not be preferable to be inside Luan Bajraktari’s ‘fenced space’. Two ropes of barbed wire complete the fence on the top. One is tempted to forget the metaphor of the border, the camp and the prison and to move into the freedom of this enclosure.",
     credit: "Text by Marina Faust — Parallel Vienna, 2015",
+  },
+  {
+    id: "milots-brother",
+    title: "Milot's brother",
+    year: 2018,
+    medium: "Chalk",
+    dimensions: "112 × 35 × 15 cm",
+    image: milotsBrother1.url,
+    images: [milotsBrother1.url, milotsBrother2.url, milotsBrother3.url, milotsBrother4.url],
+    orientation: "portrait",
+    description:
+      "The work corresponds with a previous sculpture by the artist, Miloti, that was also shown at the National Gallery of Kosovo a few years ago. Unlike Miloti that was made of bronze, Bajraktari's current sculpture is made of gypsum, and thus not only challenges the conception of monuments but also enables the boy to be at one and the same time an accuser, a spectator and a witness.",
+    credit: "Text by Avi Lubin",
   },
   {
     id: "national-hero",
