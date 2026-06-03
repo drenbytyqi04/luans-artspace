@@ -36,9 +36,9 @@ const WorksIndexRoute = WorksIndexRouteImport.update({
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorksWorkIdRoute = WorksWorkIdRouteImport.update({
-  id: '/$workId',
-  path: '/$workId',
-  getParentRoute: () => WorksRoute,
+  id: '/works/$workId',
+  path: '/works/$workId',
+  getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
@@ -81,6 +81,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BiographyRoute: typeof BiographyRoute
   ContactRoute: typeof ContactRoute
+  WorksWorkIdRoute: typeof WorksWorkIdRoute
   WorksIndexRoute: typeof WorksIndexRoute
 }
 
@@ -116,10 +117,10 @@ declare module '@tanstack/react-router' {
     }
     '/works/$workId': {
       id: '/works/$workId'
-      path: '/$workId'
+      path: '/works/$workId'
       fullPath: '/works/$workId'
       preLoaderRoute: typeof WorksWorkIdRouteImport
-      parentRoute: typeof WorksRoute
+      parentRoute: typeof rootRouteImport
     }
   }
 }
@@ -128,6 +129,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BiographyRoute: BiographyRoute,
   ContactRoute: ContactRoute,
+  WorksWorkIdRoute: WorksWorkIdRoute,
   WorksIndexRoute: WorksIndexRoute,
 }
 export const routeTree = rootRouteImport
