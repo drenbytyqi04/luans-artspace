@@ -1,0 +1,62 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { works } from "@/lib/works";
+
+export const Route = createFileRoute("/works")({
+  head: () => ({
+    meta: [
+      { title: "Works — Luan Bajraktari" },
+      { name: "description", content: "Selected works by Luan Bajraktari: paintings, sculpture and installation, 2021–2024." },
+      { property: "og:title", content: "Works — Luan Bajraktari" },
+      { property: "og:description", content: "Selected works, 2021–2024." },
+      { property: "og:url", content: "/works" },
+    ],
+    links: [{ rel: "canonical", href: "/works" }],
+  }),
+  component: WorksPage,
+});
+
+function WorksPage() {
+  return (
+    <div className="mx-auto max-w-[1600px] px-6 md:px-10 py-16 md:py-24">
+      <header className="mb-12 md:mb-20 flex items-baseline justify-between border-b border-border pb-6">
+        <h1 className="font-serif text-3xl md:text-5xl">Works</h1>
+        <span className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
+          {works.length} pieces — 2021–2024
+        </span>
+      </header>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+        {works.map((w) => (
+          <Link
+            key={w.id}
+            to="/works/$workId"
+            params={{ workId: w.id }}
+            className="group block"
+          >
+            <div className="overflow-hidden bg-muted">
+              <img
+                src={w.image}
+                alt={`${w.title}, ${w.year}`}
+                loading="lazy"
+                className={
+                  "w-full object-cover transition-all duration-700 group-hover:scale-[1.02] " +
+                  (w.orientation === "portrait"
+                    ? "aspect-[4/5]"
+                    : w.orientation === "landscape"
+                    ? "aspect-[5/4]"
+                    : "aspect-square")
+                }
+              />
+            </div>
+            <div className="mt-4 flex items-baseline justify-between opacity-70 group-hover:opacity-100 transition-opacity">
+              <h2 className="font-serif text-lg italic">{w.title}</h2>
+              <span className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
+                {w.year}
+              </span>
+            </div>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
