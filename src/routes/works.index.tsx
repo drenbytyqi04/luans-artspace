@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { works } from "@/lib/works";
 
-export const Route = createFileRoute("/works")({
+export const Route = createFileRoute("/works/")({
   head: () => ({
     meta: [
       { title: "Works — Luan Bajraktari" },
