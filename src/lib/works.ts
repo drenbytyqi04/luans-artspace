@@ -26,6 +26,9 @@ import huni3 from "@/assets/huni-3.jpg.asset.json";
 import tasteAccident1 from "@/assets/taste-accident-1.jpg.asset.json";
 import tasteAccident2 from "@/assets/taste-accident-2.jpg.asset.json";
 import tasteAccident3 from "@/assets/taste-accident-3.jpg.asset.json";
+import speca1 from "@/assets/speca-1.jpg.asset.json";
+import speca2 from "@/assets/speca-2.jpg.asset.json";
+import speca3 from "@/assets/speca-3.jpg.asset.json";
 
 export interface Work {
   id: string;
