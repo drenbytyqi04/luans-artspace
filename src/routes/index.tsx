@@ -1,29 +1,46 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import heroImage from "@/assets/hero.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title: "Luan Bajraktari — Contemporary Artist" },
+      { name: "description", content: "Contemporary artist based in Berlin. Paintings, sculpture and installation." },
+      { property: "og:title", content: "Luan Bajraktari — Contemporary Artist" },
+      { property: "og:description", content: "Contemporary artist based in Berlin." },
+      { property: "og:url", content: "/" },
+      { property: "og:image", content: heroImage },
     ],
+    links: [{ rel: "canonical", href: "/" }],
   }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
+    <section className="relative -mt-16 h-screen w-full overflow-hidden">
       <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
+        src={heroImage}
+        alt="Untitled work by Luan Bajraktari"
+        className="absolute inset-0 h-full w-full object-cover"
       />
-    </div>
+      <div className="absolute inset-0 bg-gradient-to-b from-background/10 via-transparent to-background/40" />
+      <div className="relative z-10 flex h-full flex-col justify-end px-6 md:px-10 pb-16 md:pb-20">
+        <div className="max-w-xl">
+          <p className="text-xs uppercase tracking-[0.24em] text-foreground/70 mb-4">
+            Selected work — 2021–2024
+          </p>
+          <h1 className="font-serif text-4xl md:text-6xl leading-[1.05] text-foreground">
+            Luan Bajraktari
+          </h1>
+          <Link
+            to="/biography"
+            className="mt-8 inline-block text-xs uppercase tracking-[0.24em] border-b border-foreground pb-1"
+          >
+            Learn more
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }
