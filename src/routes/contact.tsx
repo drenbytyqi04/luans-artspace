@@ -4,9 +4,9 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Luan Bajraktari" },
-      { name: "description", content: "Studio contact and address. Berlin, Charlottenburg." },
+      { name: "description", content: "Contact Luan Bajraktari. Lives and works between Vienna and Prishtina." },
       { property: "og:title", content: "Contact — Luan Bajraktari" },
-      { property: "og:description", content: "Studio contact, Berlin." },
+      { property: "og:description", content: "Studio inquiries — Vienna & Prishtina." },
       { property: "og:url", content: "/contact" },
     ],
     links: [{ rel: "canonical", href: "/contact" }],
@@ -24,28 +24,26 @@ function Contact() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
         <div className="space-y-10 text-sm md:text-base">
-          <Block label="Studio">
-            Schlüterstraße 38<br />
-            10629 Berlin — Charlottenburg<br />
-            Germany
+          <Block label="Based in">
+            Vienna &amp; Prishtina
           </Block>
           <Block label="Email">
-            <a href="mailto:studio@luanbajraktari.com" className="underline underline-offset-4 decoration-border hover:decoration-foreground">
-              studio@luanbajraktari.com
+            <a
+              href="mailto:luanbajraktari@yahoo.com"
+              className="underline underline-offset-4 decoration-border hover:decoration-foreground"
+            >
+              luanbajraktari@yahoo.com
             </a>
           </Block>
-          <Block label="Telephone">
-            <a href="tel:+493012345678" className="hover:text-foreground">+49 30 1234 5678</a>
-          </Block>
-          <Block label="Representation">
-            For sales and exhibition inquiries, please contact the studio directly.
+          <Block label="Inquiries">
+            For exhibitions, commissions, press and sales, please write to the studio directly.
           </Block>
         </div>
 
         <div className="aspect-square md:aspect-auto md:h-[500px] border border-border overflow-hidden bg-muted">
           <iframe
-            title="Studio location — Charlottenburg, Berlin"
-            src="https://www.openstreetmap.org/export/embed.html?bbox=13.296%2C52.502%2C13.318%2C52.512&layer=mapnik&marker=52.507%2C13.307"
+            title="Vienna — studio location"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=16.30%2C48.18%2C16.43%2C48.23&layer=mapnik&marker=48.2082%2C16.3738"
             className="w-full h-full grayscale"
             loading="lazy"
           />
