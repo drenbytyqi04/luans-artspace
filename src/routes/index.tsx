@@ -24,8 +24,12 @@ function Index() {
       <img
         src={heroImage}
         alt="Untitled work by Luan Bajraktari"
+        loading="eager"
+        decoding="sync"
+        fetchPriority="high"
         className="absolute inset-0 h-full w-full object-cover"
       />
+
       <div className="absolute inset-0 bg-gradient-to-b from-background/10 via-transparent to-background/40" />
       <div className="relative z-10 flex h-full flex-col justify-end px-6 md:px-10 pb-16 md:pb-20">
         <div className="max-w-xl">
