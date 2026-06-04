@@ -29,6 +29,9 @@ import tasteAccident3 from "@/assets/taste-accident-3.jpg.asset.json";
 import speca1 from "@/assets/speca-1.jpg.asset.json";
 import speca2 from "@/assets/speca-2.jpg.asset.json";
 import speca3 from "@/assets/speca-3.jpg.asset.json";
+import wallet1 from "@/assets/wallet-1.jpg.asset.json";
+import wallet2 from "@/assets/wallet-2.jpg.asset.json";
+import wallet3 from "@/assets/wallet-3.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -141,6 +144,18 @@ export const works: Work[] = [
     orientation: "portrait",
     description:
       "The work carries the memory of home, transforming this humble vegetable into a monument of memory and belonging, a symbol of nourishment that shapes both body and identity.",
+  },
+  {
+    id: "wallet",
+    title: "Wallet",
+    year: 2019,
+    medium: "Bronze",
+    dimensions: "10 × 12 × 3 cm",
+    image: wallet1.url,
+    images: [wallet1.url, wallet2.url, wallet3.url],
+    orientation: "landscape",
+    description:
+      "A worn wallet cast in bronze and placed under a vitrine — an intimate everyday object elevated to the status of a relic. Stripped of its function, it becomes a quiet monument to labour, memory, and the weight of what we carry.",
   },
   {
     id: "untitled-i",
