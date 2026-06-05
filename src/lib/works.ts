@@ -35,6 +35,7 @@ import wallet3 from "@/assets/wallet-3.jpg.asset.json";
 import brick1 from "@/assets/brick-1.jpg.asset.json";
 import brick2 from "@/assets/brick-2.jpg.asset.json";
 import brick3 from "@/assets/brick-3.jpg.asset.json";
+import topi from "@/assets/topi.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -171,6 +172,18 @@ export const works: Work[] = [
     orientation: "landscape",
     description:
       "An ordinary brick cast in bronze — a humble building block transformed into a quiet monument. Stripped of its utilitarian role, it speaks to labour, construction, and the weight of memory embedded in the most common materials of home.",
+  },
+  {
+    id: "topi",
+    title: "Topi",
+    year: 2010,
+    medium: "Ceramic",
+    dimensions: "22 × 22 cm",
+    image: topi.url,
+    orientation: "square",
+    description:
+      "A familiar object of play and encounter is transformed into sculpture, evoking both tension and beauty. \"This strange object, primed for an impossible match, suggests a clash of cultures and materials while nevertheless anticipating a beautiful game.\"",
+    credit: "Text by Charles Esche",
   },
   {
     id: "untitled-i",
