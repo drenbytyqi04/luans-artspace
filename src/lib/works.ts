@@ -32,6 +32,9 @@ import speca3 from "@/assets/speca-3.jpg.asset.json";
 import wallet1 from "@/assets/wallet-1.jpg.asset.json";
 import wallet2 from "@/assets/wallet-2.jpg.asset.json";
 import wallet3 from "@/assets/wallet-3.jpg.asset.json";
+import brick1 from "@/assets/brick-1.jpg.asset.json";
+import brick2 from "@/assets/brick-2.jpg.asset.json";
+import brick3 from "@/assets/brick-3.jpg.asset.json";
 
 export interface Work {
   id: string;
