@@ -32,6 +32,9 @@ import speca3 from "@/assets/speca-3.jpg.asset.json";
 import wallet1 from "@/assets/wallet-1.jpg.asset.json";
 import wallet2 from "@/assets/wallet-2.jpg.asset.json";
 import wallet3 from "@/assets/wallet-3.jpg.asset.json";
+import brick1 from "@/assets/brick-1.jpg.asset.json";
+import brick2 from "@/assets/brick-2.jpg.asset.json";
+import brick3 from "@/assets/brick-3.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -156,6 +159,18 @@ export const works: Work[] = [
     orientation: "landscape",
     description:
       "A worn wallet cast in bronze and placed under a vitrine — an intimate everyday object elevated to the status of a relic. Stripped of its function, it becomes a quiet monument to labour, memory, and the weight of what we carry.",
+  },
+  {
+    id: "brick",
+    title: "Brick",
+    year: 2020,
+    medium: "Bronze",
+    dimensions: "22 × 11 × 6 cm",
+    image: brick1.url,
+    images: [brick1.url, brick2.url, brick3.url],
+    orientation: "landscape",
+    description:
+      "An ordinary brick cast in bronze — a humble building block transformed into a quiet monument. Stripped of its utilitarian role, it speaks to labour, construction, and the weight of memory embedded in the most common materials of home.",
   },
   {
     id: "untitled-i",
