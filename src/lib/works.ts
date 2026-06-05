@@ -36,6 +36,12 @@ import brick1 from "@/assets/brick-1.jpg.asset.json";
 import brick2 from "@/assets/brick-2.jpg.asset.json";
 import brick3 from "@/assets/brick-3.jpg.asset.json";
 import topi from "@/assets/topi.jpg.asset.json";
+import installation1 from "@/assets/installation-1.jpg.asset.json";
+import installation2 from "@/assets/installation-2.jpg.asset.json";
+import installation3 from "@/assets/installation-3.jpg.asset.json";
+import installation4 from "@/assets/installation-4.jpg.asset.json";
+import installation5 from "@/assets/installation-5.jpg.asset.json";
+import installation6 from "@/assets/installation-6.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -184,6 +190,26 @@ export const works: Work[] = [
     description:
       "A familiar object of play and encounter is transformed into sculpture, evoking both tension and beauty. \"This strange object, primed for an impossible match, suggests a clash of cultures and materials while nevertheless anticipating a beautiful game.\"",
     credit: "Text by Charles Esche",
+  },
+  {
+    id: "space-for-memories-unmade",
+    title: "Space for Memories Unmade",
+    year: 2022,
+    medium: "Ready-made furniture and domestic objects",
+    dimensions: "Variable dimensions",
+    image: installation1.url,
+    images: [
+      installation1.url,
+      installation2.url,
+      installation3.url,
+      installation4.url,
+      installation5.url,
+      installation6.url,
+    ],
+    orientation: "landscape",
+    description:
+      "Luan Bajraktari’s work investigates quotidian lived experiences by changing the character of an object and analyzing our relationship to it. For Space for Memories Unmade, he transformed the gallery into a living room built from remnants of previous interiors, using his childhood home as a primary reference. Through ready-made furniture and domestic objects sourced from his own house and other homes, the installation reflects on memory, diasporic belonging, and the social and emotional charge embedded in everyday interiors. Giving a public dimension to a private sphere, the work invites reflection on gender dynamics, home rituals, and the living room as a carrier of collective experience.",
+    credit: "Text by Hana Halilaj",
   },
   {
     id: "untitled-i",
