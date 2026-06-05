@@ -36,6 +36,12 @@ import brick1 from "@/assets/brick-1.jpg.asset.json";
 import brick2 from "@/assets/brick-2.jpg.asset.json";
 import brick3 from "@/assets/brick-3.jpg.asset.json";
 import topi from "@/assets/topi.jpg.asset.json";
+import installation1 from "@/assets/installation-1.jpg.asset.json";
+import installation2 from "@/assets/installation-2.jpg.asset.json";
+import installation3 from "@/assets/installation-3.jpg.asset.json";
+import installation4 from "@/assets/installation-4.jpg.asset.json";
+import installation5 from "@/assets/installation-5.jpg.asset.json";
+import installation6 from "@/assets/installation-6.jpg.asset.json";
 
 export interface Work {
   id: string;
