@@ -161,6 +161,18 @@ export const works: Work[] = [
       "A worn wallet cast in bronze and placed under a vitrine — an intimate everyday object elevated to the status of a relic. Stripped of its function, it becomes a quiet monument to labour, memory, and the weight of what we carry.",
   },
   {
+    id: "brick",
+    title: "Brick",
+    year: 2020,
+    medium: "Bronze",
+    dimensions: "22 × 11 × 6 cm",
+    image: brick1.url,
+    images: [brick1.url, brick2.url, brick3.url],
+    orientation: "landscape",
+    description:
+      "An ordinary brick cast in bronze — a humble building block transformed into a quiet monument. Stripped of its utilitarian role, it speaks to labour, construction, and the weight of memory embedded in the most common materials of home.",
+  },
+  {
     id: "untitled-i",
     title: "Untitled I",
     year: 2024,
