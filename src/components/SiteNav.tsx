@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 
 const links = [
-  { to: "/", label: "Index" },
+  { to: "/", label: "Home" },
   { to: "/works", label: "Works" },
   { to: "/biography", label: "Biography" },
   { to: "/contact", label: "Contact" },
