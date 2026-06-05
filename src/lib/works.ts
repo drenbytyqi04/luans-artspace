@@ -192,6 +192,26 @@ export const works: Work[] = [
     credit: "Text by Charles Esche",
   },
   {
+    id: "space-for-memories-unmade",
+    title: "Space for Memories Unmade",
+    year: 2022,
+    medium: "Ready-made furniture and domestic objects",
+    dimensions: "Variable dimensions",
+    image: installation1.url,
+    images: [
+      installation1.url,
+      installation2.url,
+      installation3.url,
+      installation4.url,
+      installation5.url,
+      installation6.url,
+    ],
+    orientation: "landscape",
+    description:
+      "Luan Bajraktari’s work investigates quotidian lived experiences by changing the character of an object and analyzing our relationship to it. For Space for Memories Unmade, he transformed the gallery into a living room built from remnants of previous interiors, using his childhood home as a primary reference. Through ready-made furniture and domestic objects sourced from his own house and other homes, the installation reflects on memory, diasporic belonging, and the social and emotional charge embedded in everyday interiors. Giving a public dimension to a private sphere, the work invites reflection on gender dynamics, home rituals, and the living room as a carrier of collective experience.",
+    credit: "Text by Hana Halilaj",
+  },
+  {
     id: "untitled-i",
     title: "Untitled I",
     year: 2024,
