@@ -35,6 +35,7 @@ import wallet3 from "@/assets/wallet-3.jpg.asset.json";
 import brick1 from "@/assets/brick-1.jpg.asset.json";
 import brick2 from "@/assets/brick-2.jpg.asset.json";
 import brick3 from "@/assets/brick-3.jpg.asset.json";
+import topi from "@/assets/topi.jpg.asset.json";
 
 export interface Work {
   id: string;
