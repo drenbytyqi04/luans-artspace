@@ -42,6 +42,9 @@ import installation3 from "@/assets/installation-3.jpg.asset.json";
 import installation4 from "@/assets/installation-4.jpg.asset.json";
 import installation5 from "@/assets/installation-5.jpg.asset.json";
 import installation6 from "@/assets/installation-6.jpg.asset.json";
+import field1 from "@/assets/field-1.jpg.asset.json";
+import field2 from "@/assets/field-2.jpg.asset.json";
+import field3 from "@/assets/field-3.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -178,6 +181,19 @@ export const works: Work[] = [
     orientation: "landscape",
     description:
       "An ordinary brick cast in bronze — a humble building block transformed into a quiet monument. Stripped of its utilitarian role, it speaks to labour, construction, and the weight of memory embedded in the most common materials of home.",
+  },
+  {
+    id: "loja",
+    title: "Loja",
+    year: 2018,
+    medium: "Grass, wood, net",
+    dimensions: "700 × 720 cm",
+    image: field1.url,
+    images: [field1.url, field2.url, field3.url],
+    orientation: "landscape",
+    description:
+      "Loja presents a soccer field with three white goals — a metaphor for political conflict. The work asks whether opposing sides could confront each other directly, like in a game, while also opening the possibility of a third perspective that disrupts binary divisions.",
+    credit: "Text by Avi Lubin — Installation view: National Gallery of Kosovo",
   },
   {
     id: "topi",
