@@ -21,14 +21,16 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <section className="relative -mt-16 h-screen w-full overflow-hidden">
-      <img
-        src={heroImage}
-        alt="Untitled work by Luan Bajraktari"
-        loading="eager"
-        decoding="sync"
-        fetchPriority="high"
-        className="absolute inset-0 h-full w-full object-cover"
-      />
+      <Link to="/works" className="absolute inset-0 z-0">
+        <img
+          src={heroImage}
+          alt="Untitled work by Luan Bajraktari"
+          loading="eager"
+          decoding="sync"
+          fetchPriority="high"
+          className="h-full w-full object-cover"
+        />
+      </Link>
 
       <div className="absolute inset-0 bg-gradient-to-b from-background/10 via-transparent to-background/40" />
       <div className="relative z-10 flex h-full flex-col justify-end px-6 md:px-10 pb-16 md:pb-20">
