@@ -1,9 +1,3 @@
-import work1 from "@/assets/work-1.jpg";
-import work2 from "@/assets/work-2.jpg";
-import work3 from "@/assets/work-3.jpg";
-import work4 from "@/assets/work-4.jpg";
-import work5 from "@/assets/work-5.jpg";
-import work6 from "@/assets/work-6.jpg";
 import identita1 from "@/assets/identita-1.jpg.asset.json";
 import identita2 from "@/assets/identita-2.jpg.asset.json";
 import identita3 from "@/assets/identita-3.jpg.asset.json";
@@ -242,72 +236,6 @@ export const works: Work[] = [
     description:
       "Luan Bajraktari’s work investigates quotidian lived experiences by changing the character of an object and analyzing our relationship to it. For Space for Memories Unmade, he transformed the gallery into a living room built from remnants of previous interiors, using his childhood home as a primary reference. Through ready-made furniture and domestic objects sourced from his own house and other homes, the installation reflects on memory, diasporic belonging, and the social and emotional charge embedded in everyday interiors. Giving a public dimension to a private sphere, the work invites reflection on gender dynamics, home rituals, and the living room as a carrier of collective experience.",
     credit: "Text by Hana Halilaj",
-  },
-  {
-    id: "untitled-i",
-    title: "Untitled I",
-    year: 2024,
-    medium: "Oil on linen",
-    dimensions: "180 × 140 cm",
-    image: work1,
-    orientation: "portrait",
-    description:
-      "Part of an ongoing series investigating the residue of memory through layered fields of pigment.",
-  },
-  {
-    id: "interval",
-    title: "Interval",
-    year: 2023,
-    medium: "Mixed media on canvas",
-    dimensions: "150 × 200 cm",
-    image: work2,
-    orientation: "landscape",
-    description:
-      "A study on geometry and erasure, balancing graphite gesture with monochrome restraint.",
-  },
-  {
-    id: "monument-iv",
-    title: "Monument IV",
-    year: 2023,
-    medium: "Concrete, steel",
-    dimensions: "Variable",
-    image: work3,
-    orientation: "portrait",
-    description:
-      "Sculptural installation exploring weight and architectural memory in post-industrial space.",
-  },
-  {
-    id: "thresholds",
-    title: "Thresholds",
-    year: 2022,
-    medium: "Oil and pigment on linen",
-    dimensions: "160 × 160 cm",
-    image: work4,
-    orientation: "square",
-    description:
-      "Gestural fields of sienna and warm grey that propose a quiet horizon line.",
-  },
-  {
-    id: "suspended-archive",
-    title: "Suspended Archive",
-    year: 2022,
-    medium: "Paper, thread, light",
-    dimensions: "Site-specific",
-    image: work5,
-    orientation: "landscape",
-    description:
-      "An immersive installation of suspended sheets responding to natural light throughout the day.",
-  },
-  {
-    id: "notations",
-    title: "Notations",
-    year: 2021,
-    medium: "Ink and graphite on paper",
-    dimensions: "70 × 50 cm",
-    image: work6,
-    orientation: "portrait",
-    description:
-      "Working drawings made daily — a private grammar of marks and intervals.",
   },
 ];
 
