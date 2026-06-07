@@ -45,6 +45,9 @@ import installation6 from "@/assets/installation-6.jpg.asset.json";
 import field1 from "@/assets/field-1.jpg.asset.json";
 import field2 from "@/assets/field-2.jpg.asset.json";
 import field3 from "@/assets/field-3.jpg.asset.json";
+import ladder1 from "@/assets/ladder-1.jpg.asset.json";
+import ladder2 from "@/assets/ladder-2.jpg.asset.json";
+import ladder3 from "@/assets/ladder-3.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -194,6 +197,19 @@ export const works: Work[] = [
     description:
       "Loja presents a soccer field with three white goals — a metaphor for political conflict. The work asks whether opposing sides could confront each other directly, like in a game, while also opening the possibility of a third perspective that disrupts binary divisions.",
     credit: "Text by Avi Lubin — Installation view: National Gallery of Kosovo",
+  },
+  {
+    id: "accident-of-emotion",
+    title: "Accident of Emotion",
+    year: 2014,
+    medium: "Wood, iron",
+    dimensions: "500 × 450 cm",
+    image: ladder1.url,
+    images: [ladder1.url, ladder2.url, ladder3.url],
+    orientation: "portrait",
+    description:
+      "Installed in the public square of Skopje, the work confronts the surrounding monuments of power with a temporary, precarious structure. It reflects on ambition, instability, and the contradictions of collective memory.",
+    credit: "Installation view: Skopje",
   },
   {
     id: "topi",
