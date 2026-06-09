@@ -58,18 +58,19 @@ function WorkDetail() {
         </p>
       </header>
 
-      <div className="mt-8 space-y-6">
+      <div className="mt-8 grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
         {images.map((src: string, i: number) => (
-          <div key={i} className="bg-muted">
+          <div key={i} className="bg-muted overflow-hidden">
             <img
               src={src}
               alt={`${work.title}, ${work.year} — view ${i + 1}`}
-              className="w-full h-auto"
+              className="w-full h-full object-cover aspect-[4/3]"
               loading={i === 0 ? "eager" : "lazy"}
             />
           </div>
         ))}
       </div>
+
 
       <div className="mt-12 md:mt-16 max-w-3xl">
         <p className="text-sm md:text-base leading-relaxed text-muted-foreground">
