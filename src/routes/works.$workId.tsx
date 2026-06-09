@@ -40,8 +40,9 @@ export const Route = createFileRoute("/works/$workId")({
 
 function WorkDetail() {
   const { work } = Route.useLoaderData();
+  const images = work.images ?? [work.image];
   return (
-    <article className="mx-auto max-w-[1400px] px-6 md:px-10 py-12 md:py-20">
+    <article className="mx-auto max-w-[1100px] px-6 md:px-10 py-12 md:py-16">
       <Link
         to="/works"
         className="text-xs uppercase tracking-[0.18em] text-muted-foreground hover:text-foreground"
@@ -49,45 +50,38 @@ function WorkDetail() {
         ← Works
       </Link>
 
-      <div className="mt-8 grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-12 lg:gap-20 items-start">
-        <div className="space-y-6">
-          {(work.images ?? [work.image]).map((src: string, i: number) => (
-            <div key={i} className="bg-muted">
-              <img
-                src={src}
-                alt={`${work.title}, ${work.year} — view ${i + 1}`}
-                className="w-full h-auto"
-                loading={i === 0 ? "eager" : "lazy"}
-              />
-            </div>
-          ))}
-        </div>
-        <aside className="lg:sticky lg:top-28">
-          <h1 className="font-serif text-3xl md:text-4xl italic">{work.title}</h1>
-          <dl className="mt-8 space-y-3 text-sm">
-            <Row label="Year" value={String(work.year)} />
-            <Row label="Medium" value={work.medium} />
-            <Row label="Dimensions" value={work.dimensions} />
-          </dl>
-          <p className="mt-10 text-sm leading-relaxed text-muted-foreground max-w-md">
-            {work.description}
+      <header className="mt-10 md:mt-14">
+        <h1 className="font-serif text-3xl md:text-5xl leading-tight">{work.title}</h1>
+        <p className="mt-6 text-sm font-semibold">{work.year}</p>
+        <p className="mt-4 text-sm font-semibold">
+          {[work.medium, work.dimensions].filter(Boolean).join(", ")}
+        </p>
+      </header>
+
+      <div className="mt-8 space-y-6">
+        {images.map((src: string, i: number) => (
+          <div key={i} className="bg-muted">
+            <img
+              src={src}
+              alt={`${work.title}, ${work.year} — view ${i + 1}`}
+              className="w-full h-auto"
+              loading={i === 0 ? "eager" : "lazy"}
+            />
+          </div>
+        ))}
+      </div>
+
+      <div className="mt-12 md:mt-16 max-w-3xl">
+        <p className="text-sm md:text-base leading-relaxed text-muted-foreground">
+          {work.description}
+        </p>
+        {work.credit && (
+          <p className="mt-6 text-xs uppercase tracking-[0.18em] text-muted-foreground">
+            {work.credit}
           </p>
-          {work.credit && (
-            <p className="mt-6 text-xs uppercase tracking-[0.18em] text-muted-foreground">
-              {work.credit}
-            </p>
-          )}
-        </aside>
+        )}
       </div>
     </article>
   );
 }
 
-function Row({ label, value }: { label: string; value: string }) {
-  return (
-    <div className="flex gap-6 border-b border-border pb-3">
-      <dt className="w-28 text-xs uppercase tracking-[0.18em] text-muted-foreground">{label}</dt>
-      <dd className="flex-1">{value}</dd>
-    </div>
-  );
-}
