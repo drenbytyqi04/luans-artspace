@@ -32,8 +32,8 @@ function Index() {
         />
       </Link>
 
-      <div className="absolute inset-0 bg-gradient-to-b from-background/10 via-transparent to-background/40" />
-      <div className="relative z-10 flex h-full flex-col justify-end px-6 md:px-10 pb-16 md:pb-20">
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/10 via-transparent to-background/40" />
+      <div className="pointer-events-none relative z-10 flex h-full flex-col justify-end px-6 md:px-10 pb-16 md:pb-20">
         <div className="max-w-xl">
           <p className="text-xs uppercase tracking-[0.24em] text-foreground/70 mb-4">
             Selected work — 2021–2024
