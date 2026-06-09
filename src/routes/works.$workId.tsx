@@ -166,7 +166,7 @@ function WorkDetail() {
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex gap-2 justify-center min-w-min">
-                {images.map((src, i) => (
+                {images.map((src: string, i: number) => (
                   <button
                     key={i}
                     type="button"
