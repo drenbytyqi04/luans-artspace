@@ -43,7 +43,7 @@ function Index() {
           </h1>
           <Link
             to="/biography"
-            className="mt-8 inline-block text-xs uppercase tracking-[0.24em] border-b border-foreground pb-1"
+            className="pointer-events-auto mt-8 inline-block text-xs uppercase tracking-[0.24em] border-b border-foreground pb-1"
           >
             Learn more
           </Link>
