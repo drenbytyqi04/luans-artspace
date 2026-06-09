@@ -147,7 +147,7 @@ function WorkDetail() {
             <img
               src={images[lightboxIndex]}
               alt={`${work.title} — view ${lightboxIndex + 1}`}
-              className="max-h-full max-w-full object-contain"
+              className="max-h-[calc(100vh-12rem)] max-w-full object-contain"
             />
 
             <button
