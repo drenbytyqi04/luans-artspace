@@ -38,15 +38,9 @@ function WorksPage() {
                 src={w.image}
                 alt={`${w.title}, ${w.year}`}
                 loading="lazy"
-                className={
-                  "w-full object-cover transition-all duration-700 group-hover:scale-[1.02] " +
-                  (w.orientation === "portrait"
-                    ? "aspect-[4/5]"
-                    : w.orientation === "landscape"
-                    ? "aspect-[5/4]"
-                    : "aspect-square")
-                }
+                className="w-full h-full object-cover aspect-square transition-all duration-700 group-hover:scale-[1.02]"
               />
+
             </div>
             <div className="mt-4 flex items-baseline justify-between opacity-70 group-hover:opacity-100 transition-opacity">
               <h2 className="font-serif text-lg italic">{w.title}</h2>
