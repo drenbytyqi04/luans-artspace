@@ -185,7 +185,7 @@ function WorkDetail() {
                     }`}
                     aria-label={`Go to image ${i + 1}`}
                   >
-                    <img src={src} alt="" className="h-full w-full object-cover" />
+                    <img src={src} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
                   </button>
                 ))}
               </div>
