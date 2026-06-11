@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const links = [
   { to: "/", label: "Home" },
@@ -12,46 +12,62 @@ const links = [
 export function SiteNav() {
   const [open, setOpen] = useState(false);
 
+  useEffect(() => {
+    if (open) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm border-b border-border">
-      <div className="mx-auto max-w-[1600px] px-6 md:px-10 h-16 flex items-center justify-between">
-        <Link to="/" className="font-serif text-lg tracking-tight">
-          Luan Bajraktari
-        </Link>
+    <>
+      <header className="fixed top-0 left-0 right-0 z-40 bg-background/80 backdrop-blur-sm border-b border-border">
+        <div className="mx-auto max-w-[1600px] px-6 md:px-10 h-16 flex items-center justify-between">
+          <Link to="/" className="font-serif text-lg tracking-tight">
+            Luan Bajraktari
+          </Link>
 
-        {/* Desktop nav */}
-        <nav className="hidden md:flex items-center gap-10 text-xs uppercase tracking-[0.18em]">
-          {links.map((l) => (
-            <Link
-              key={l.to}
-              to={l.to}
-              activeOptions={{ exact: true }}
-              activeProps={{ className: "text-foreground" }}
-              inactiveProps={{ className: "text-muted-foreground hover:text-foreground transition-colors" }}
-            >
-              {l.label}
-            </Link>
-          ))}
-        </nav>
+          {/* Desktop nav */}
+          <nav className="hidden md:flex items-center gap-10 text-xs uppercase tracking-[0.18em]">
+            {links.map((l) => (
+              <Link
+                key={l.to}
+                to={l.to}
+                activeOptions={{ exact: true }}
+                activeProps={{ className: "text-foreground" }}
+                inactiveProps={{ className: "text-muted-foreground hover:text-foreground transition-colors" }}
+              >
+                {l.label}
+              </Link>
+            ))}
+          </nav>
 
-        {/* Mobile menu button */}
-        <button
-          onClick={() => setOpen(true)}
-          className="md:hidden p-2 -mr-2 text-foreground"
-          aria-label="Open menu"
-        >
-          <Menu className="h-5 w-5" />
-        </button>
-      </div>
+          {/* Mobile menu button */}
+          <button
+            onClick={() => setOpen(true)}
+            className="md:hidden p-2 -mr-2 text-foreground"
+            aria-label="Open menu"
+          >
+            <Menu className="h-5 w-5" />
+          </button>
+        </div>
+      </header>
 
-      {/* Mobile overlay */}
+      {/* Mobile overlay — rendered outside header to avoid stacking issues */}
       {open && (
-        <div className="fixed inset-0 z-50 md:hidden">
+        <div className="fixed inset-0 z-[100] md:hidden">
           <div
-            className="absolute inset-0 bg-black/40 backdrop-blur-sm"
+            className="absolute inset-0 bg-black/50"
             onClick={() => setOpen(false)}
           />
-          <div className="absolute right-0 top-0 h-full w-3/4 max-w-sm bg-background border-l border-border p-6 shadow-xl animate-in slide-in-from-right duration-300">
+          <div
+            className="absolute right-0 top-0 h-full w-3/4 max-w-sm border-l border-border p-6 shadow-xl flex flex-col"
+            style={{ backgroundColor: "var(--background)" }}
+          >
             <div className="flex items-center justify-between mb-10">
               <span className="font-serif text-lg tracking-tight">Menu</span>
               <button
@@ -79,7 +95,7 @@ export function SiteNav() {
           </div>
         </div>
       )}
-    </header>
+    </>
   );
 }
 
