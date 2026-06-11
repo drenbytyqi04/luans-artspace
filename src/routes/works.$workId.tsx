@@ -152,6 +152,8 @@ function WorkDetail() {
             <img
               src={images[lightboxIndex]}
               alt={`${work.title} — view ${lightboxIndex + 1}`}
+              decoding="async"
+              fetchPriority="high"
               className="max-h-[calc(100vh-12rem)] max-w-full object-contain"
             />
 
