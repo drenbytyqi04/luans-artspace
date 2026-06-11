@@ -99,6 +99,11 @@ function WorkDetail() {
               alt={`${work.title}, ${work.year} — view ${i + 1}`}
               className="w-full h-full object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.02]"
               loading={i === 0 ? "eager" : "lazy"}
+              decoding="async"
+              fetchPriority={i === 0 ? "high" : "low"}
+              width="800"
+              height="600"
+              sizes="(min-width: 768px) 33vw, 50vw"
             />
           </button>
         ))}
@@ -147,6 +152,8 @@ function WorkDetail() {
             <img
               src={images[lightboxIndex]}
               alt={`${work.title} — view ${lightboxIndex + 1}`}
+              decoding="async"
+              fetchPriority="high"
               className="max-h-[calc(100vh-12rem)] max-w-full object-contain"
             />
 
@@ -178,7 +185,7 @@ function WorkDetail() {
                     }`}
                     aria-label={`Go to image ${i + 1}`}
                   >
-                    <img src={src} alt="" className="h-full w-full object-cover" />
+                    <img src={src} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
                   </button>
                 ))}
               </div>

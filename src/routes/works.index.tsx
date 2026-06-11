@@ -26,19 +26,24 @@ function WorksPage() {
       </header>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
-        {works.map((w) => (
+        {works.map((w, idx) => (
           <Link
             key={w.id}
             to="/works/$workId"
             params={{ workId: w.id }}
             className="group block"
           >
-            <div className="overflow-hidden bg-muted">
+            <div className="overflow-hidden bg-muted aspect-square">
               <img
                 src={w.image}
                 alt={`${w.title}, ${w.year}`}
-                loading="lazy"
-                className="w-full h-full object-cover aspect-square transition-all duration-700 group-hover:scale-[1.02]"
+                loading={idx < 3 ? "eager" : "lazy"}
+                decoding="async"
+                fetchPriority={idx < 3 ? "high" : "low"}
+                width="800"
+                height="800"
+                sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                className="w-full h-full object-cover transition-all duration-700 group-hover:scale-[1.02]"
               />
 
             </div>
