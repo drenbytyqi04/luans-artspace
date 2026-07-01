@@ -57,15 +57,16 @@ export function SiteNav() {
         </div>
       </header>
 
-      {/* Mobile overlay — rendered outside header to avoid stacking issues */}
+      {/* Mobile overlay — dim page content but keep the header visible above it */}
       {open && (
-        <div className="fixed inset-0 z-[100] md:hidden">
+        <>
           <div
-            className="absolute inset-0 bg-black/50"
+            className="fixed inset-0 z-30 bg-black/50 md:hidden"
             onClick={() => setOpen(false)}
+            aria-hidden="true"
           />
           <div
-            className="absolute right-0 top-0 h-full w-3/4 max-w-sm border-l border-border p-6 shadow-xl flex flex-col"
+            className="fixed right-0 top-0 h-full w-3/4 max-w-sm z-50 border-l border-border p-6 shadow-xl flex flex-col md:hidden"
             style={{ backgroundColor: "var(--background)" }}
           >
             <div className="flex items-center justify-between mb-10">
@@ -93,7 +94,7 @@ export function SiteNav() {
               ))}
             </nav>
           </div>
-        </div>
+        </>
       )}
     </>
   );
