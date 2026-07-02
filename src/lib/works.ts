@@ -42,6 +42,10 @@ import field3 from "@/assets/field-3.jpg.asset.json";
 import ladder1 from "@/assets/ladder-1.jpg.asset.json";
 import ladder2 from "@/assets/ladder-2.jpg.asset.json";
 import ladder3 from "@/assets/ladder-3.jpg.asset.json";
+import miloti1 from "@/assets/miloti-1.jpg.asset.json";
+import miloti2 from "@/assets/miloti-2.jpg.asset.json";
+import miloti3 from "@/assets/miloti-3.jpg.asset.json";
+import miloti4 from "@/assets/miloti-4.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -82,6 +86,18 @@ export const works: Work[] = [
     description:
       "Luan Bajraktari has created an additional space in the former post office building in Vienna, which resembles a monarchist labyrinth with long corridors and countless rooms. A space in the space made with fences and pliers. A space confined by wire mesh. A non-accessible space. Not a cage — it is open at the top. Sky is allowed. One cannot enter, but one can see inside the confined. Into the delimitation. Does one find oneself inside or outside? And of what? His ‘fenced space’ fills the exhibition space completely; it is transparent and creates the idea of imprisonment. It remains unclear if the viewer outside is not the prisoner and if it would not be preferable to be inside Luan Bajraktari’s ‘fenced space’. Two ropes of barbed wire complete the fence on the top. One is tempted to forget the metaphor of the border, the camp and the prison and to move into the freedom of this enclosure.",
     credit: "Text by Marina Faust — Parallel Vienna, 2015",
+  },
+  {
+    id: "miloti",
+    title: "Miloti",
+    year: 2015,
+    medium: "Bronze",
+    dimensions: "112 × 35 × 15 cm",
+    image: miloti1.url,
+    images: [miloti1.url, miloti2.url, miloti3.url, miloti4.url],
+    orientation: "portrait",
+    description:
+      "Miloti is a bronze sculpture of a young boy, exhibited at the National Gallery of Kosovo. Standing alone in the gallery space, the figure occupies the room with a quiet, unassuming presence — a child rendered as a monument, reversing the conventional scale and gravitas of public statuary. The work reflects on childhood, memory, and the way personal figures can carry the weight usually reserved for national heroes.",
   },
   {
     id: "milots-brother",
