@@ -16,17 +16,18 @@ export const Route = createFileRoute("/works/")({
 });
 
 function WorksPage() {
+  const visibleWorks = works.filter((w) => w.image);
   return (
     <div className="mx-auto max-w-[1600px] px-6 md:px-10 py-16 md:py-24">
       <header className="mb-12 md:mb-20 flex items-baseline justify-between border-b border-border pb-6">
         <h1 className="font-serif text-3xl md:text-5xl">Works</h1>
         <span className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
-          {works.length} pieces — 2021–2024
+          {visibleWorks.length} pieces — 2021–2024
         </span>
       </header>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
-        {works.map((w, idx) => (
+        {visibleWorks.map((w, idx) => (
           <Link
             key={w.id}
             to="/works/$workId"
