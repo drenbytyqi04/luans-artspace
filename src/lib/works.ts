@@ -46,6 +46,10 @@ import miloti1 from "@/assets/miloti-1.jpg.asset.json";
 import miloti2 from "@/assets/miloti-2.jpg.asset.json";
 import miloti3 from "@/assets/miloti-3.jpg.asset.json";
 import miloti4 from "@/assets/miloti-4.jpg.asset.json";
+import milotsBrotherNew1 from "@/assets/milots-brother-new-1.jpg.asset.json";
+import milotsBrotherNew2 from "@/assets/milots-brother-new-2.jpg.asset.json";
+import milotsBrotherNew3 from "@/assets/milots-brother-new-3.jpg.asset.json";
+import milotsBrotherNew4 from "@/assets/milots-brother-new-4.jpg.asset.json";
 
 export interface Work {
   id: string;
