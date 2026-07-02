@@ -42,6 +42,10 @@ import field3 from "@/assets/field-3.jpg.asset.json";
 import ladder1 from "@/assets/ladder-1.jpg.asset.json";
 import ladder2 from "@/assets/ladder-2.jpg.asset.json";
 import ladder3 from "@/assets/ladder-3.jpg.asset.json";
+import miloti1 from "@/assets/miloti-1.jpg.asset.json";
+import miloti2 from "@/assets/miloti-2.jpg.asset.json";
+import miloti3 from "@/assets/miloti-3.jpg.asset.json";
+import miloti4 from "@/assets/miloti-4.jpg.asset.json";
 
 export interface Work {
   id: string;
