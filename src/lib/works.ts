@@ -122,8 +122,8 @@ export const works: Work[] = [
     year: 2018,
     medium: "Chalk",
     dimensions: "112 × 35 × 15 cm",
-    image: "",
-    images: [],
+    image: milotsBrotherNew1.url,
+    images: [milotsBrotherNew1.url, milotsBrotherNew2.url, milotsBrotherNew3.url, milotsBrotherNew4.url],
     orientation: "portrait",
     description:
       "The work corresponds with a previous sculpture by the artist, Miloti, that was also shown at the National Gallery of Kosovo a few years ago. Unlike Miloti that was made of bronze, Bajraktari's current sculpture is made of gypsum, and thus not only challenges the conception of monuments but also enables the boy to be at one and the same time an accuser, a spectator and a witness.",
