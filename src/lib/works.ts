@@ -46,6 +46,10 @@ import miloti1 from "@/assets/miloti-1.jpg.asset.json";
 import miloti2 from "@/assets/miloti-2.jpg.asset.json";
 import miloti3 from "@/assets/miloti-3.jpg.asset.json";
 import miloti4 from "@/assets/miloti-4.jpg.asset.json";
+import milotsBrotherNew1 from "@/assets/milots-brother-new-1.jpg.asset.json";
+import milotsBrotherNew2 from "@/assets/milots-brother-new-2.jpg.asset.json";
+import milotsBrotherNew3 from "@/assets/milots-brother-new-3.jpg.asset.json";
+import milotsBrotherNew4 from "@/assets/milots-brother-new-4.jpg.asset.json";
 
 export interface Work {
   id: string;
@@ -118,8 +122,8 @@ export const works: Work[] = [
     year: 2018,
     medium: "Chalk",
     dimensions: "112 × 35 × 15 cm",
-    image: "",
-    images: [],
+    image: milotsBrotherNew1.url,
+    images: [milotsBrotherNew1.url, milotsBrotherNew2.url, milotsBrotherNew3.url, milotsBrotherNew4.url],
     orientation: "portrait",
     description:
       "The work corresponds with a previous sculpture by the artist, Miloti, that was also shown at the National Gallery of Kosovo a few years ago. Unlike Miloti that was made of bronze, Bajraktari's current sculpture is made of gypsum, and thus not only challenges the conception of monuments but also enables the boy to be at one and the same time an accuser, a spectator and a witness.",
