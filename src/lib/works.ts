@@ -88,6 +88,18 @@ export const works: Work[] = [
     credit: "Text by Marina Faust — Parallel Vienna, 2015",
   },
   {
+    id: "miloti",
+    title: "Miloti",
+    year: 2015,
+    medium: "Bronze",
+    dimensions: "112 × 35 × 15 cm",
+    image: miloti1.url,
+    images: [miloti1.url, miloti2.url, miloti3.url, miloti4.url],
+    orientation: "portrait",
+    description:
+      "Miloti is a bronze sculpture of a young boy, exhibited at the National Gallery of Kosovo. Standing alone in the gallery space, the figure occupies the room with a quiet, unassuming presence — a child rendered as a monument, reversing the conventional scale and gravitas of public statuary. The work reflects on childhood, memory, and the way personal figures can carry the weight usually reserved for national heroes.",
+  },
+  {
     id: "milots-brother",
     title: "Milot's brother",
     year: 2018,
