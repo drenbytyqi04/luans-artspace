@@ -6,10 +6,7 @@ import untitled2013b from "@/assets/untitled-2013-2.jpg.asset.json";
 import untitled2013c from "@/assets/untitled-2013-3.jpg.asset.json";
 import nationalHero1 from "@/assets/national-hero-1.jpg.asset.json";
 import nationalHero2 from "@/assets/national-hero-2.jpg.asset.json";
-import milotsBrotherBronze1 from "@/assets/milots-brother-bronze-1.jpg.asset.json";
-import milotsBrotherBronze2 from "@/assets/milots-brother-bronze-2.jpg.asset.json";
-import milotsBrotherBronze3 from "@/assets/milots-brother-bronze-3.jpg.asset.json";
-import milotsBrotherBronze4 from "@/assets/milots-brother-bronze-4.jpg.asset.json";
+import nationalHero2 from "@/assets/national-hero-2.jpg.asset.json";
 import huni1 from "@/assets/huni-1.jpg.asset.json";
 import huni2 from "@/assets/huni-2.jpg.asset.json";
 import huni3 from "@/assets/huni-3.jpg.asset.json";
@@ -22,8 +19,8 @@ import speca3 from "@/assets/speca-3.jpg.asset.json";
 import wallet1 from "@/assets/wallet-1.jpg.asset.json";
 import wallet2 from "@/assets/wallet-2.jpg.asset.json";
 import wallet3 from "@/assets/wallet-3.jpg.asset.json";
+import brick1 from "@/assets/brick-1.jpg.asset.json";
 import brick2 from "@/assets/brick-2.jpg.asset.json";
-import brick3 from "@/assets/brick-3.jpg.asset.json";
 import topi from "@/assets/topi.jpg.asset.json";
 import installation1 from "@/assets/installation-1.jpg.asset.json";
 import installation2 from "@/assets/installation-2.jpg.asset.json";
@@ -93,16 +90,7 @@ export const works: Work[] = [
     medium: "Bronze",
     dimensions: "112 × 35 × 15 cm",
     image: miloti1.url,
-    images: [
-      miloti1.url,
-      miloti2.url,
-      miloti3.url,
-      miloti4.url,
-      milotsBrotherBronze1.url,
-      milotsBrotherBronze2.url,
-      milotsBrotherBronze3.url,
-      milotsBrotherBronze4.url,
-    ],
+    images: [miloti1.url, miloti2.url, miloti3.url, miloti4.url],
     orientation: "portrait",
     description:
       "Miloti is a bronze sculpture of a young boy, exhibited at the National Gallery of Kosovo. Standing alone in the gallery space, the figure occupies the room with a quiet, unassuming presence — a child rendered as a monument, reversing the conventional scale and gravitas of public statuary. The work reflects on childhood, memory, and the way personal figures can carry the weight usually reserved for national heroes.",
