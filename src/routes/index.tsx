@@ -35,7 +35,7 @@ function Index() {
       
       <div className="pointer-events-none relative z-10 flex h-full flex-col justify-end px-6 md:px-10 pb-16 md:pb-20">
         <div className="max-w-xl text-shadow-[0_1px_3px_rgba(255,255,255,0.6)]">
-          <h1 className="font-serif text-4xl md:text-6xl leading-[1.05] text-foreground">
+          <h1 className="font-serif text-5xl md:text-7xl leading-[1.05] text-white text-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
             Luan Bajraktari
           </h1>
         </div>
