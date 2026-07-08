@@ -28,7 +28,7 @@ function Index() {
           loading="eager"
           decoding="sync"
           fetchPriority="high"
-          className="h-full w-full object-cover"
+          className="h-full w-full object-contain object-center"
         />
       </Link>
 
