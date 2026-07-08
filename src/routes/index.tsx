@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import heroAsset from "@/assets/hero-boots-hq.jpg.asset.json";
+import heroAsset from "@/assets/hero-boots-wide.png.asset.json";
 
 const heroImage = heroAsset.url;
 
@@ -28,13 +28,13 @@ function Index() {
           loading="eager"
           decoding="sync"
           fetchPriority="high"
-          className="h-full w-full object-contain object-center"
+          className="h-full w-full object-cover object-center"
         />
       </Link>
 
       
       <div className="pointer-events-none relative z-10 flex h-full flex-col justify-end px-6 md:px-10 pb-16 md:pb-20">
-        <div className="max-w-xl">
+        <div className="max-w-xl text-shadow-[0_1px_3px_rgba(255,255,255,0.6)]">
           <p className="text-xs uppercase tracking-[0.24em] text-foreground/70 mb-4">
             Selected work — 2021–2024
           </p>
