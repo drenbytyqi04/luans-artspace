@@ -26,7 +26,7 @@ function WorksPage() {
         </span>
       </header>
 
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-12">
+      <div className="grid grid-cols-3 md:grid-cols-4 gap-x-4 md:gap-x-6 gap-y-10 md:gap-y-12">
         {visibleWorks.map((w, idx) => (
           <Link
             key={w.id}
@@ -43,10 +43,9 @@ function WorksPage() {
                 fetchPriority={idx < 4 ? "high" : "low"}
                 width="600"
                 height="600"
-                sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                sizes="(min-width: 1280px) 25vw, (min-width: 768px) 25vw, 33vw"
                 className="w-full h-full object-cover transition-all duration-700 group-hover:scale-[1.02]"
               />
-
             </div>
             <div className="mt-4 flex items-baseline justify-between opacity-70 group-hover:opacity-100 transition-opacity">
               <h2 className="font-serif text-lg italic">{w.title}</h2>
