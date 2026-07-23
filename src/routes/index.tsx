@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import heroAsset from "@/assets/hero-identita.png.asset.json";
+import heroAsset from "@/assets/identita-2.jpg.asset.json";
 
 const heroImage = heroAsset.url;
 
