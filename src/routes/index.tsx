@@ -20,10 +20,10 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <section className="relative -mt-16 h-screen w-full overflow-hidden px-8 md:px-12 lg:px-20 pt-28 md:pt-32 lg:pt-36 pb-0">
+    <section className="relative -mt-16 h-screen w-full overflow-hidden px-8 md:px-12 lg:px-20 pt-28 md:pt-32 lg:pt-36 pb-4 flex flex-col">
       <Link
         to="/works"
-        className="relative block h-full w-full overflow-hidden"
+        className="relative block flex-1 w-full overflow-hidden"
       >
         <img
           src={heroImage}
@@ -34,6 +34,13 @@ function Index() {
           className="h-full w-full object-contain object-center"
         />
       </Link>
+
+      <footer className="border-t border-border/50 py-5 text-xs uppercase tracking-[0.18em] text-muted-foreground">
+        <div className="flex flex-col md:flex-row gap-2 md:gap-0 md:items-end md:justify-between">
+          <span>© {new Date().getFullYear()} Luan Bajraktari</span>
+          <span>Studio — Berlin, Charlottenburg</span>
+        </div>
+      </footer>
     </section>
   );
 }
