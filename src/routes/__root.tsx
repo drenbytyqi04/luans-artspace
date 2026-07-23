@@ -106,13 +106,15 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const router = useRouter();
+  const isHome = router.state.location.pathname === "/";
   return (
     <QueryClientProvider client={queryClient}>
       <SiteNav />
       <main className="pt-16">
         <Outlet />
       </main>
-      <SiteFooter />
+      {!isHome && <SiteFooter />}
     </QueryClientProvider>
   );
 }
