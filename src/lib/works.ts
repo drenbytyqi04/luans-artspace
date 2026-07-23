@@ -158,7 +158,7 @@ export const works: Work[] = [
     orientation: "portrait",
     description:
       "The work carries the memory of home, transforming this humble vegetable into a monument of memory and belonging, a symbol of nourishment that shapes both body and identity.",
-    credit: "PHOTOS BY TAMARA RAMETSTEINER",
+    photoCredit: "PHOTOS BY TAMARA RAMETSTEINER",
   },
   {
     id: "wallet",
