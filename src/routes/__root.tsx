@@ -111,7 +111,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <SiteNav />
-      <main className={isHome ? undefined : "pt-16"}>
+      <main className="pt-16">
         <Outlet />
       </main>
       {!isHome && <SiteFooter />}
