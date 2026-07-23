@@ -156,7 +156,7 @@ export const works: Work[] = [
     images: [speca1.url, speca2.url, speca3.url],
     orientation: "portrait",
     description:
-      "The work carries the memory of home, transforming this humble vegetable into a monument of memory and belonging, a symbol of nourishment that shapes both body and identity.\n\nPhotos by Tamara Rametsteiner.",
+      "The work carries the memory of home, transforming this humble vegetable into a monument of memory and belonging, a symbol of nourishment that shapes both body and identity.\n\n\nPHOTOS BY TAMARA RAMETSTEINER.",
   },
   {
     id: "wallet",
