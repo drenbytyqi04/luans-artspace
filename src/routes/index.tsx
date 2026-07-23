@@ -20,18 +20,20 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <section className="relative -mt-16 h-screen w-full overflow-hidden p-4 md:p-6 lg:p-10 pt-20 md:pt-24 lg:pt-28">
-      <Link to="/works" className="absolute top-20 md:top-24 lg:top-28 inset-x-4 md:inset-x-6 lg:inset-x-10 bottom-4 md:bottom-6 lg:bottom-10 z-0">
+    <section className="relative -mt-16 h-screen w-full overflow-hidden p-6 md:p-10 lg:p-16 pt-24 md:pt-28 lg:pt-32">
+      <Link
+        to="/works"
+        className="relative block h-full w-full overflow-hidden"
+      >
         <img
           src={heroImage}
           alt="Untitled work by Luan Bajraktari"
           loading="eager"
           decoding="sync"
           fetchPriority="high"
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-contain object-center"
         />
       </Link>
-
     </section>
   );
 }
