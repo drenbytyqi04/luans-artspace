@@ -109,6 +109,12 @@ function WorkDetail() {
         ))}
       </div>
 
+      {work.photoCredit && (
+        <p className="mt-10 md:mt-14 text-center text-xs uppercase tracking-[0.18em] text-muted-foreground">
+          {work.photoCredit}
+        </p>
+      )}
+
       <div className="mt-12 md:mt-16 max-w-3xl">
         <p className="text-sm md:text-base leading-relaxed text-muted-foreground">
           {work.description}
