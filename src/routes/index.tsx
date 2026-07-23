@@ -35,7 +35,7 @@ function Index() {
         />
       </Link>
 
-      <footer className="bg-[rgb(219,219,217)] border-t border-border/50 -mx-8 md:-mx-12 lg:-mx-20 py-5 text-xs uppercase tracking-[0.18em] text-muted-foreground">
+      <footer className="bg-[#e6e6e6] border-t border-border/50 -mx-8 md:-mx-12 lg:-mx-20 py-5 text-xs uppercase tracking-[0.18em] text-muted-foreground">
         <div className="px-8 md:px-12 lg:px-20 flex flex-col md:flex-row gap-2 md:gap-0 md:items-end md:justify-between">
           <span>© {new Date().getFullYear()} Luan Bajraktari</span>
           <span>Studio — Berlin, Charlottenburg</span>
