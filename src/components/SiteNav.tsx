@@ -104,7 +104,7 @@ export function SiteFooter() {
     <footer className="bg-[#e6e6e6] border-t border-border mt-24">
       <div className="mx-auto max-w-[1600px] px-6 md:px-10 py-10 flex flex-col md:flex-row gap-4 md:items-end md:justify-between text-xs uppercase tracking-[0.18em] text-muted-foreground">
         <div>© {new Date().getFullYear()} Luan Bajraktari</div>
-        <div>Studio — Berlin, Charlottenburg</div>
+        <div>Studio — Vienna & Prishtina</div>
       </div>
     </footer>
   );
