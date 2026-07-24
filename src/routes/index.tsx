@@ -20,10 +20,10 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <section className="relative -mt-16 h-screen w-full overflow-hidden px-8 md:px-12 lg:px-20 pt-20 md:pt-24 lg:pt-28 pb-0 flex flex-col">
+    <section className="relative -mt-16 h-screen w-full overflow-hidden px-8 md:px-12 lg:px-20 pt-12 md:pt-16 lg:pt-20 pb-0 flex flex-col">
       <Link
         to="/works"
-        className="relative block flex-1 w-full overflow-hidden mb-24 md:mb-28 lg:mb-32"
+        className="relative block flex-1 w-full overflow-hidden mb-12 md:mb-16 lg:mb-20"
       >
         <img
           src={heroImage}
