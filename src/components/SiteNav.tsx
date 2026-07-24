@@ -66,7 +66,7 @@ export function SiteNav() {
             aria-hidden="true"
           />
           <div
-            className="fixed right-0 top-0 h-full w-3/4 max-w-sm z-50 bg-[#e6e6e6] border-l border-border p-6 shadow-xl flex flex-col md:hidden"
+            className="fixed right-0 top-0 h-full w-3/4 max-w-sm z-50 bg-white border-l border-border p-6 shadow-xl flex flex-col md:hidden"
           >
             <div className="flex items-center justify-between mb-10">
               <span className="font-serif text-lg tracking-tight">Menu</span>
