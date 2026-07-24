@@ -19,11 +19,8 @@ function WorksPage() {
   const visibleWorks = works.filter((w) => w.image);
   return (
     <div className="mx-auto max-w-[1400px] px-6 md:px-10 py-16 md:py-24">
-      <header className="mb-10 md:mb-16 flex items-baseline justify-between border-b border-border pb-6">
+      <header className="mb-10 md:mb-16 flex items-baseline border-b border-border pb-6">
         <h1 className="font-serif text-3xl md:text-5xl">Works</h1>
-        <span className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
-          {visibleWorks.length} pieces — 2021–2024
-        </span>
       </header>
 
       <div className="grid grid-cols-3 md:grid-cols-4 gap-x-4 md:gap-x-6 gap-y-10 md:gap-y-12">
