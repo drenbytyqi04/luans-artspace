@@ -12,36 +12,35 @@ import huni3 from "@/assets/huni-3.jpg.asset.json";
 import tasteAccident1 from "@/assets/taste-accident-1.jpg.asset.json";
 import tasteAccident2 from "@/assets/taste-accident-2.jpg.asset.json";
 import tasteAccident3 from "@/assets/taste-accident-3.jpg.asset.json";
-import speca1 from "@/assets/speca-1.jpg.asset.json";
-import speca2 from "@/assets/speca-2.jpg.asset.json";
-import speca3 from "@/assets/speca-3.jpg.asset.json";
-import wallet1 from "@/assets/wallet-1.jpg.asset.json";
-import wallet2 from "@/assets/wallet-2.jpg.asset.json";
-import wallet3 from "@/assets/wallet-3.jpg.asset.json";
 import brick1 from "@/assets/brick-1.jpg.asset.json";
 import brick2 from "@/assets/brick-2.jpg.asset.json";
 import brick3 from "@/assets/brick-3.jpg.asset.json";
 import topi from "@/assets/topi.jpg.asset.json";
-import installation1 from "@/assets/installation-1.jpg.asset.json";
-import installation2 from "@/assets/installation-2.jpg.asset.json";
-import installation3 from "@/assets/installation-3.jpg.asset.json";
-import installation4 from "@/assets/installation-4.jpg.asset.json";
-import installation5 from "@/assets/installation-5.jpg.asset.json";
-import installation6 from "@/assets/installation-6.jpg.asset.json";
 import field1 from "@/assets/field-1.jpg.asset.json";
 import field2 from "@/assets/field-2.jpg.asset.json";
 import field3 from "@/assets/field-3.jpg.asset.json";
 import ladder1 from "@/assets/ladder-1.jpg.asset.json";
 import ladder2 from "@/assets/ladder-2.jpg.asset.json";
 import ladder3 from "@/assets/ladder-3.jpg.asset.json";
-import miloti1 from "@/assets/miloti-1.jpg.asset.json";
-import miloti2 from "@/assets/miloti-2.jpg.asset.json";
-import miloti3 from "@/assets/miloti-3.jpg.asset.json";
-import miloti4 from "@/assets/miloti-4.jpg.asset.json";
-import milotsBrotherNew1 from "@/assets/milots-brother-new-1.jpg.asset.json";
-import milotsBrotherNew2 from "@/assets/milots-brother-new-2.jpg.asset.json";
-import milotsBrotherNew3 from "@/assets/milots-brother-new-3.jpg.asset.json";
-import milotsBrotherNew4 from "@/assets/milots-brother-new-4.jpg.asset.json";
+
+import miloti1 from "@/assets/miloti-real-1.jpg";
+import miloti2 from "@/assets/miloti-real-2.jpg";
+import miloti3 from "@/assets/miloti-real-3.jpg";
+import miloti4 from "@/assets/miloti-real-4.jpg";
+import milotsBrother1 from "@/assets/milots-brother-real-1.jpg";
+import milotsBrother2 from "@/assets/milots-brother-real-2.jpg";
+import speca1 from "@/assets/speca-real-1.jpg";
+import speca2 from "@/assets/speca-real-2.jpg";
+import speca3 from "@/assets/speca-real-3.jpg";
+import speca4 from "@/assets/speca-real-4.jpg";
+import speca5 from "@/assets/speca-real-5.jpg";
+import speca6 from "@/assets/speca-real-6.jpg";
+import wallet1 from "@/assets/wallet-real-1.jpg";
+import wallet2 from "@/assets/wallet-real-2.jpg";
+import wallet3 from "@/assets/wallet-real-3.jpg";
+import memories1 from "@/assets/memories-real-1.jpg";
+import memories2 from "@/assets/memories-real-2.jpg";
+import memories3 from "@/assets/memories-real-3.jpg";
 
 export interface Work {
   id: string;
@@ -90,8 +89,8 @@ export const works: Work[] = [
     year: 2015,
     medium: "Bronze",
     dimensions: "112 × 35 × 15 cm",
-    image: miloti1.url,
-    images: [miloti1.url, miloti2.url, miloti3.url, miloti4.url],
+    image: miloti1,
+    images: [miloti1, miloti2, miloti3, miloti4],
     orientation: "portrait",
     description:
       "Miloti is a bronze sculpture of a young boy, exhibited at the National Gallery of Kosovo. Standing alone in the gallery space, the figure occupies the room with a quiet, unassuming presence — a child rendered as a monument, reversing the conventional scale and gravitas of public statuary. The work reflects on childhood, memory, and the way personal figures can carry the weight usually reserved for national heroes.",
@@ -102,8 +101,8 @@ export const works: Work[] = [
     year: 2018,
     medium: "Chalk",
     dimensions: "112 × 35 × 15 cm",
-    image: milotsBrotherNew1.url,
-    images: [milotsBrotherNew1.url, milotsBrotherNew2.url, milotsBrotherNew3.url, milotsBrotherNew4.url],
+    image: milotsBrother1,
+    images: [milotsBrother1, milotsBrother2],
     orientation: "portrait",
     description:
       "The work corresponds with a previous sculpture by the artist, Miloti, that was also shown at the National Gallery of Kosovo a few years ago. Unlike Miloti that was made of bronze, Bajraktari's current sculpture is made of gypsum, and thus not only challenges the conception of monuments but also enables the boy to be at one and the same time an accuser, a spectator and a witness.",
@@ -153,8 +152,8 @@ export const works: Work[] = [
     year: 2015,
     medium: "Bronze",
     dimensions: "12 × 8 × 8 cm",
-    image: speca1.url,
-    images: [speca1.url, speca2.url, speca3.url],
+    image: speca1,
+    images: [speca1, speca2, speca3, speca4, speca5, speca6],
     orientation: "portrait",
     description:
       "The work carries the memory of home, transforming this humble vegetable into a monument of memory and belonging, a symbol of nourishment that shapes both body and identity.",
@@ -166,8 +165,8 @@ export const works: Work[] = [
     year: 2019,
     medium: "Bronze",
     dimensions: "10 × 12 × 3 cm",
-    image: wallet1.url,
-    images: [wallet1.url, wallet2.url, wallet3.url],
+    image: wallet1,
+    images: [wallet1, wallet2, wallet3],
     orientation: "landscape",
     description:
       "A worn wallet cast in bronze and placed under a vitrine — an intimate everyday object elevated to the status of a relic. Stripped of its function, it becomes a quiet monument to labour, memory, and the weight of what we carry.",
@@ -228,15 +227,8 @@ export const works: Work[] = [
     year: 2022,
     medium: "Ready-made furniture and domestic objects",
     dimensions: "Variable dimensions",
-    image: installation1.url,
-    images: [
-      installation1.url,
-      installation2.url,
-      installation3.url,
-      installation4.url,
-      installation5.url,
-      installation6.url,
-    ],
+    image: memories1,
+    images: [memories1, memories2, memories3],
     orientation: "landscape",
     description:
       "Luan Bajraktari’s work investigates quotidian lived experiences by changing the character of an object and analyzing our relationship to it. His sculptural installations reconsider the binaries of usefulness and uselessness, the material and immaterial, and question the normative associations of everyday items. For the exhibition Space for Memories Unmade, he presented a newly commissioned work that transformed the gallery into a living room created from remnants of previous interiors. Through architectural and interior design interventions, the artist produces a quintessential domestic environment by using his childhood home as a primary reference. The exhibition aimed to subvert the institutional structures, and create a space that invites reflection and dialogue.\n\nExploring the notion of home from a diasporic perspective, for this exhibition Bajraktari uses ready-made furniture and domestic objects that constitute a ubiquitous living room interior of Kosovar homes and the larger region. Although the basic arrangement of a living room tends to be similar across the globe, the patterns and aesthetics of the carpet, sofa, curtains, and heater amongst other objects presented, tacitly reflect an embodied affectivity. The objects Bajraktari brings into his gallery living room were all sourced from his own house and other homes, embodying their memories of previous lives and the environments they were used in. These objects were selected randomly to convey and emphasize the general feeling, rather than igniting special ideas on their own. Through architectural intervention, the exhibition draws attention to memories embedded in objects and spaces and examines spatial experiences as a signifier of social and economic classes.\n\nGiving a public dimension to a private sphere, and vice versa, the exhibition aimed to activate the installation beyond its tangibility. The conceived environment by Bajraktari invited discussion on the gender dynamics and social norms that play out in Kosovar households and beyond, home interactions and cultural practices that shape the individual and collective experiences, and the role of the living room as an architectural element.",
