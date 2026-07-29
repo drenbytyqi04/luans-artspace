@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { getWork } from "@/lib/works";
+import { PictureImg } from "@/components/PictureImg";
 
 
 export const Route = createFileRoute("/works/$workId")({
