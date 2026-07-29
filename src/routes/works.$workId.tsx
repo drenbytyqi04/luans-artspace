@@ -156,11 +156,12 @@ function WorkDetail() {
               <ChevronLeft className="h-8 w-8 md:h-10 md:w-10" />
             </button>
 
-            <img
+            <PictureImg
               src={images[lightboxIndex]}
               alt={`${work.title} — view ${lightboxIndex + 1}`}
               decoding="async"
               fetchPriority="high"
+              sizes="100vw"
               className="max-h-[calc(100vh-12rem)] max-w-full object-contain"
             />
 
