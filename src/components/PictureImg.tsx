@@ -25,7 +25,7 @@ export function PictureImg({ src, alt, sizes, ...rest }: Props) {
   }
   const srcSet = `${v.w800} 800w, ${v.w1600} 1600w, ${v.full} 2400w`;
   return (
-    <picture>
+    <picture style={{ display: "contents" }}>
       <source type="image/webp" srcSet={srcSet} sizes={sizes} />
       <img src={src} alt={alt} sizes={sizes} {...rest} />
     </picture>
