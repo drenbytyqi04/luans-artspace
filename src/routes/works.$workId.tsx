@@ -95,15 +95,15 @@ function WorkDetail() {
             className="bg-muted overflow-hidden group cursor-zoom-in"
             aria-label={`Open image ${i + 1}`}
           >
-            <img
+            <PictureImg
               src={src}
               alt={`${work.title}, ${work.year} — view ${i + 1}`}
               className="w-full h-full object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.02]"
               loading={i === 0 ? "eager" : "lazy"}
               decoding="async"
               fetchPriority={i === 0 ? "high" : "low"}
-              width="800"
-              height="600"
+              width={800}
+              height={600}
               sizes="(min-width: 768px) 33vw, 50vw"
             />
           </button>
