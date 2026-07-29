@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { works } from "@/lib/works";
+import { PictureImg } from "@/components/PictureImg";
 
 export const Route = createFileRoute("/works/")({
   head: () => ({
@@ -32,14 +33,14 @@ function WorksPage() {
             className="group block"
           >
             <div className="overflow-hidden bg-muted aspect-square">
-              <img
+              <PictureImg
                 src={w.image}
                 alt={`${w.title}, ${w.year}`}
                 loading={idx < 4 ? "eager" : "lazy"}
                 decoding="async"
                 fetchPriority={idx < 4 ? "high" : "low"}
-                width="600"
-                height="600"
+                width={600}
+                height={600}
                 sizes="(min-width: 1280px) 25vw, (min-width: 768px) 25vw, 33vw"
                 className="w-full h-full object-cover transition-all duration-700 group-hover:scale-[1.02]"
               />

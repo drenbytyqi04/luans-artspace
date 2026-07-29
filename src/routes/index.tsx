@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import heroAsset from "@/assets/identita-2.jpg.asset.json";
+import { PictureImg } from "@/components/PictureImg";
 
 const heroImage = heroAsset.url;
 
@@ -25,12 +26,13 @@ function Index() {
         to="/works"
         className="relative block flex-1 w-full overflow-hidden mb-6 md:mb-8 lg:mb-10"
       >
-        <img
+        <PictureImg
           src={heroImage}
           alt="Untitled work by Luan Bajraktari"
           loading="eager"
           decoding="sync"
           fetchPriority="high"
+          sizes="100vw"
           className="h-full w-full object-contain object-center"
         />
       </Link>

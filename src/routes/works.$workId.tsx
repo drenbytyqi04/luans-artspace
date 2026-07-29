@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { getWork } from "@/lib/works";
+import { PictureImg } from "@/components/PictureImg";
 
 
 export const Route = createFileRoute("/works/$workId")({
@@ -94,15 +95,15 @@ function WorkDetail() {
             className="bg-muted overflow-hidden group cursor-zoom-in"
             aria-label={`Open image ${i + 1}`}
           >
-            <img
+            <PictureImg
               src={src}
               alt={`${work.title}, ${work.year} — view ${i + 1}`}
               className="w-full h-full object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.02]"
               loading={i === 0 ? "eager" : "lazy"}
               decoding="async"
               fetchPriority={i === 0 ? "high" : "low"}
-              width="800"
-              height="600"
+              width={800}
+              height={600}
               sizes="(min-width: 768px) 33vw, 50vw"
             />
           </button>
@@ -155,11 +156,12 @@ function WorkDetail() {
               <ChevronLeft className="h-8 w-8 md:h-10 md:w-10" />
             </button>
 
-            <img
+            <PictureImg
               src={images[lightboxIndex]}
               alt={`${work.title} — view ${lightboxIndex + 1}`}
               decoding="async"
               fetchPriority="high"
+              sizes="100vw"
               className="max-h-[calc(100vh-12rem)] max-w-full object-contain"
             />
 
