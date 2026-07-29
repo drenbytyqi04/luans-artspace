@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { works } from "@/lib/works";
+import { PictureImg } from "@/components/PictureImg";
 
 export const Route = createFileRoute("/works/")({
   head: () => ({
