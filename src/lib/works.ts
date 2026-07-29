@@ -3,13 +3,9 @@ import nationalHero2 from "@/assets/national-hero-2.jpg.asset.json";
 import huni1 from "@/assets/huni-1.jpg.asset.json";
 import huni2 from "@/assets/huni-2.jpg.asset.json";
 import huni3 from "@/assets/huni-3.jpg.asset.json";
-import tasteAccident1 from "@/assets/taste-accident-1.jpg.asset.json";
-import tasteAccident2 from "@/assets/taste-accident-2.jpg.asset.json";
-import tasteAccident3 from "@/assets/taste-accident-3.jpg.asset.json";
 import brick1 from "@/assets/brick-1.jpg.asset.json";
 import brick2 from "@/assets/brick-2.jpg.asset.json";
 import brick3 from "@/assets/brick-3.jpg.asset.json";
-import topi from "@/assets/topi.jpg.asset.json";
 import field1 from "@/assets/field-1.jpg.asset.json";
 import field2 from "@/assets/field-2.jpg.asset.json";
 import field3 from "@/assets/field-3.jpg.asset.json";
@@ -26,9 +22,10 @@ import milotsBrother2 from "@/assets/milots-brother-real-2.jpg";
 import speca1 from "@/assets/speca-real-1.jpg";
 import speca2 from "@/assets/speca-real-2.jpg";
 import speca3 from "@/assets/speca-real-3.jpg";
-import speca4 from "@/assets/speca-real-4.jpg";
-import speca5 from "@/assets/speca-real-5.jpg";
-import speca6 from "@/assets/speca-real-6.jpg";
+import tasteAccident1 from "@/assets/taste-accident-real-1.jpg";
+import tasteAccident2 from "@/assets/taste-accident-real-2.jpg";
+import tasteAccident3 from "@/assets/taste-accident-real-3.jpg";
+import topi from "@/assets/topi-real-1.jpg";
 import wallet1 from "@/assets/wallet-real-1.jpg";
 import wallet2 from "@/assets/wallet-real-2.jpg";
 import wallet3 from "@/assets/wallet-real-3.jpg";
@@ -140,8 +137,8 @@ export const works: Work[] = [
     year: 2024,
     medium: "Bronze, wood, rope",
     dimensions: "93 × 40 × 10 cm",
-    image: tasteAccident1.url,
-    images: [tasteAccident1.url, tasteAccident2.url, tasteAccident3.url],
+    image: tasteAccident1,
+    images: [tasteAccident1, tasteAccident2, tasteAccident3],
     orientation: "portrait",
     description:
       "Drawing inspiration from forms deeply rooted in his personal space and childhood, Luan Bajraktari reimagines them through different materials, seeking to uncover their deeper significance. The artist's work reflects on the notion of home from a diasporic perspective, transforming everyday objects to examine our connections to them. His sculptural installations challenge conventional binaries, such as usefulness versus uselessness and materiality versus immateriality, prompting a reevaluation of the meanings we attach to ordinary items. Objects once infused with emotional attachment — through memory, use, or heritage — transcend their functional roles to inhabit a new conceptual space. Taste Accident invites reflection, encouraging a heightened awareness of one's surroundings and the layers of meaning within familiar forms. In exploring the intersection of personal and collective experiences, Bajraktari's work engages with cultural practices and traditions that shape our understanding of identity and belonging.",
@@ -154,7 +151,7 @@ export const works: Work[] = [
     medium: "Bronze",
     dimensions: "12 × 8 × 8 cm",
     image: speca1,
-    images: [speca1, speca2, speca3, speca4, speca5, speca6],
+    images: [speca1, speca2, speca3],
     orientation: "portrait",
     description:
       "The work carries the memory of home, transforming this humble vegetable into a monument of memory and belonging, a symbol of nourishment that shapes both body and identity.",
@@ -216,7 +213,7 @@ export const works: Work[] = [
     year: 2010,
     medium: "Ceramic",
     dimensions: "22 × 22 cm",
-    image: topi.url,
+    image: topi,
     orientation: "square",
     description:
       "A familiar object of play and encounter is transformed into sculpture, evoking both tension and beauty. \"This strange object, primed for an impossible match, suggests a clash of cultures and materials while nevertheless anticipating a beautiful game.\"",
