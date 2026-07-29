@@ -38,6 +38,8 @@ import memories6 from "@/assets/memories-real-6.jpg";
 import identita1 from "@/assets/identita-real-1.jpg";
 import identita2 from "@/assets/identita-real-2.jpg";
 import identita3 from "@/assets/identita-real-3.jpg";
+import identita4 from "@/assets/identita-real-4.jpg";
+import identita5 from "@/assets/identita-real-5.jpg";
 import untitled2013a from "@/assets/untitled2013-real-1.jpg";
 
 export interface Work {
@@ -62,7 +64,7 @@ export const works: Work[] = [
     medium: "Wire",
     dimensions: "1300 × 185 × 50 cm",
     image: identita2,
-    images: [identita2, identita1, identita3],
+    images: [identita2, identita1, identita3, identita4, identita5],
     orientation: "landscape",
     description:
       "There are two doorways leading into the exhibition space. By connecting the two entrances via a slim pathway consisting of a garden fence, Luan Bajraktari renders the rest of the room unusable. The narrow route is entered from both sides, making space scarce and forcing movement in relation to others. The work reacts directly to the given space, absorbing it and shaping how bodies move within it, creating a sense of proximity, control, and constraint.",
