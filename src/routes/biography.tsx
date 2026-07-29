@@ -35,6 +35,7 @@ const solo: Entry[] = [
 ];
 
 const group: Entry[] = [
+  { year: "2026", text: "Krinzinger / AiR Kuberton: 10 Years — curated by Jerica Ziherl", place: "Kuberton, Croatia" },
   { year: "2026", text: "This is Mine Too — curated by AWCP", place: "Zeta Center for Contemporary Art" },
   { year: "2026", text: "Krinzinger Residency Exhibition", place: "Galerie Krinzinger, Vienna" },
   { year: "2025", text: "Silent Threads — curated by Sislej Xhafa", place: "Galleria Continua, Paris" },
