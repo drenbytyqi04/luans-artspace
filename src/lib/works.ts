@@ -3,9 +3,6 @@ import nationalHero2 from "@/assets/national-hero-2.jpg.asset.json";
 import huni1 from "@/assets/huni-1.jpg.asset.json";
 import huni2 from "@/assets/huni-2.jpg.asset.json";
 import huni3 from "@/assets/huni-3.jpg.asset.json";
-import brick1 from "@/assets/brick-1.jpg.asset.json";
-import brick2 from "@/assets/brick-2.jpg.asset.json";
-import brick3 from "@/assets/brick-3.jpg.asset.json";
 import field1 from "@/assets/field-1.jpg.asset.json";
 import field2 from "@/assets/field-2.jpg.asset.json";
 import field3 from "@/assets/field-3.jpg.asset.json";
@@ -26,6 +23,9 @@ import tasteAccident1 from "@/assets/taste-accident-real-1.jpg";
 import tasteAccident2 from "@/assets/taste-accident-real-2.jpg";
 import tasteAccident3 from "@/assets/taste-accident-real-3.jpg";
 import topi from "@/assets/topi-real-1.jpg";
+import brick1 from "@/assets/brick-real-1.jpg";
+import brick2 from "@/assets/brick-real-2.jpg";
+import brick3 from "@/assets/brick-real-3.jpg";
 import wallet1 from "@/assets/wallet-real-1.jpg";
 import wallet2 from "@/assets/wallet-real-2.jpg";
 import wallet3 from "@/assets/wallet-real-3.jpg";
@@ -175,8 +175,8 @@ export const works: Work[] = [
     year: 2020,
     medium: "Bronze",
     dimensions: "22 × 11 × 6 cm",
-    image: brick1.url,
-    images: [brick1.url, brick2.url, brick3.url],
+    image: brick1,
+    images: [brick1, brick2, brick3],
     orientation: "landscape",
     description:
       "An ordinary brick cast in bronze — a humble building block transformed into a quiet monument. Stripped of its utilitarian role, it speaks to labour, construction, and the weight of memory embedded in the most common materials of home.",
